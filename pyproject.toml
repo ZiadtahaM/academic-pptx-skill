@@ -1,0 +1,11 @@
+[project]
+name = "academic-pptx-skill"
+version = "0.1.0"
+description = "A Python CLI tool for generating academic PowerPoint presentations programmatically."
+authors = [{name = "Ziad Taha"}]
+dependencies = [
+    "python-pptx>=0.6.21"
+]
+
+[project.scripts]
+academic-pptx = "cli:main"
